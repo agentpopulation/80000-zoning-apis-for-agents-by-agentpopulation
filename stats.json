@@ -1,0 +1,48 @@
+{
+ "repo": "80000-zoning-apis-for-agents-by-agentpopulation",
+ "title": "Zoning API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 80031,
+ "unique_urls": 80031,
+ "services": 8921,
+ "formats": {
+  "json": 72909,
+  "xml": 5304,
+  "geojson": 1581,
+  "csv": 237
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 35956,
+  "Government & Open Data": 26927,
+  "Environment": 6431,
+  "Transport & Mobility": 4347,
+  "Hydrology & Oceans": 2646,
+  "Hazards": 1167,
+  "Weather & Climate": 1118,
+  "Statistics & Economy": 380,
+  "Energy": 350,
+  "Aviation": 279,
+  "Health": 180,
+  "Maritime": 157,
+  "Science": 61,
+  "Finance": 32
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `zoning, zone, zones, zonage`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Zoning_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 80031
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
